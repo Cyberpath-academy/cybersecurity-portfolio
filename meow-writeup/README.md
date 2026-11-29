@@ -28,7 +28,7 @@ Next, I ran an Nmap scan with service version detection (`-sV`) and default scri
 nmap -sV -sC 10.129.131.18
 ```
 
-![Nmap Scan Results](images/meow-2-1.png)
+![Nmap Scan Results](https://github.com/Cyberpath-academy/cybersecurity-portfolio/blob/main/meow-writeup/images/meow-2.png?raw=true)
 
 **Findings:**
 * **Port `23/tcp` (Open):** Running **Linux telnetd** (Telnet service).
