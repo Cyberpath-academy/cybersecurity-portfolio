@@ -1,4 +1,4 @@
-# Hack The Box — Meow (Starting Point: Tier 0)
+# Hack The Box — Meow (Starting Point)
 
 ## Overview
 **Meow** is an entry-level Linux machine from the Hack The Box Starting Point track. The goal of this lab is to connect to the target network, enumerate exposed services, identify an unauthenticated remote access service (**Telnet**), and retrieve the flag located in the root directory.
