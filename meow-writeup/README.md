@@ -15,7 +15,7 @@
 ### 1. Lab Setup & Network Connection
 After spawning the **Meow** target instance and connecting to the Hack The Box lab network via Pwnbox, the target machine was assigned the IP address `10.129.131.18`.
 
-![Target Setup](images/01-target-setup.png)
+![Target Setup](images/meow-1.png)
 
 *Why this matters:* Verifying that the VPN/Pwnbox connection is active and confirming the target IP ensures all subsequent network scans reach the right host.
 
