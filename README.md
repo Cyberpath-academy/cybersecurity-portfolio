@@ -1,25 +1,35 @@
 # Cybersecurity Portfolio
 
-Welcome to my cybersecurity portfolio repository. Here you will find hands-on labs, step-by-step write-ups, and practical exercises focused on building real-world skills in ethical hacking, penetration testing, and security fundamentals.
+Welcome to my cybersecurity portfolio repository. Here you will find hands-on offensive security write-ups, defensive SOC incident investigation reports, and practical exercises focused on building real-world skills in ethical hacking, penetration testing, and blue team triage.
 
 ## What's Inside
 
-* **Lab Write-Ups:** Detailed walkthroughs documenting methodology, observations, screenshots, and remediation steps rather than raw command dumps.
-* **Hands-On Practice:** Practical exercises covering network enumeration, service identification, and common configuration weaknesses.
+- **Offensive Lab Write-Ups:** Step-by-step walkthroughs documenting reconnaissance, enumeration, exploitation methodology, and remediation steps.
+- **SOC Incident Reports:** Structured Tier-1 alert investigations covering phishing analysis, log correlation, IOC extraction, MITRE ATT&CK mapping, and containment plans.
 
-## Featured Write-Ups
+## Featured Write-Ups & Reports
+
+### Offensive Security (Penetration Testing)
 
 | Lab / Machine | Platform | Focus Area | Write-Up |
 | :--- | :--- | :--- | :--- |
 | **Meow** | Hack The Box (Starting Point — Tier 0) | Network enumeration, Telnet access, basic remediation | [View Write-Up](meow-writeup/README.md) |
+| **Redeemer** | Hack The Box (Starting Point — Tier 0) | Service enumeration, unauthenticated Redis access, key extraction | [View Write-Up](redeemer-writeup/README.md) |
 
-## How Each Write-Up Is Structured
+### Defensive Security (SOC & Incident Response)
 
-1. **Overview:** What the exercise is and what the goal was.
-2. **Tools & Environment:** Setup, target details, and tools used.
-3. **Step-by-Step Walkthrough:** Chronological steps, screenshots, and why each step matters.
-4. **Key Takeaways & Remediation:** Main lessons learned and how to fix or prevent the issue in real environments.
+| Alert ID | Scenario | Focus Area | Report |
+| :--- | :--- | :--- | :--- |
+| **SOC-108** | Outbound Connection to Uncategorized External IP | Spear-phishing triage, endpoint/firewall log correlation, IOCs & containment | [View Report](SOC%20Reports/SOC-108%3A%20Outbound%20Connection%20to%20Uncategorized%20External%20IP)[cite: 10] |
 
-## Disclaimer
+## Repository Structure
 
-All labs, scans, and exercises documented in this repository were performed strictly in authorized training environments for educational and skill-building purposes.
+```text
+├── SOC Reports/
+│   └── SOC-108: Outbound Connection to Uncategorized External IP
+├── meow-writeup/
+│   ├── images/
+│   └── README.md
+├── redeemer-writeup/
+│   └── README.md
+└── README.md
