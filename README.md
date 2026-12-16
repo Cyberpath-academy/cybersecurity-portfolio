@@ -20,6 +20,6 @@ Welcome to my cybersecurity portfolio repository. Here you will find hands-on of
 
 | Alert ID | Scenario | Focus Area | Report |
 | :--- | :--- | :--- | :--- |
-| **SOC-108** | Outbound Connection to Uncategorized External IP | Spear-phishing triage, endpoint/firewall log correlation, IOCs & containment | [View Report](SOC%20Reports/SOC-108%3A%20Outbound%20Connection%20to%20Uncategorized%20External%20IP)[cite: 10] |
+| **SOC-108** | Outbound Connection to Uncategorized External IP | Spear-phishing triage, endpoint/firewall log correlation, IOCs & containment | [View Report](SOC Reports/SOC-108: Outbound Connection to Uncategorized External IP.md) |
 
 
